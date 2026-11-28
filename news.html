@@ -40,6 +40,15 @@ permalink: /news/
 </style>
 <br>
 <p class="news-entry">
+  <strong>[2026-11-28]</strong> I developed a GPU version of TOUGHREACT to accelerate flow and transport solves. In this benchmark, the GPU version achieved a <strong>3.94&times; overall speedup</strong>, reducing total wall-clock time from <strong>96.2 minutes to 24.4 minutes</strong>. Flow-solving time decreased from 46.4 to 4.5 minutes, while transport-solving time decreased from 37.4 to 7.5 minutes.
+</p>
+<figure class="news-benchmark-figure">
+  <a href="{{ '/figure/cpu_gpu_wall_clock.png' | relative_url }}" title="View full-size TOUGHREACT benchmark">
+    <img src="{{ '/figure/cpu_gpu_wall_clock.png' | relative_url }}" width="2374" height="1006" alt="TOUGHREACT CPU versus GPU benchmark: total wall-clock time drops from 96.2 to 24.4 minutes, a 3.94× overall speedup. Flow solves drop from 46.4 to 4.5 minutes and transport solves from 37.4 to 7.5 minutes.">
+  </a>
+  <figcaption>TOUGHREACT CPU versus GPU wall-clock comparison. Solver times include setup, GPU transfers, and synchronization. Click the figure to view it at full size.</figcaption>
+</figure>
+<p class="news-entry">
   <strong>[2026-11-15]</strong> I implemented OpenMP parallelization for equation-of-state (EOS) evaluation and Jacobian assembly in serial TRGB, and integrated a GPU solver for matrix solving. The GPU solver achieved an <strong>18.87&times; matrix-solving speedup</strong>, reducing matrix-solving time from <strong>449.78 s to 23.84 s</strong>. Combining the GPU solver with OpenMP (8 threads) achieved an <strong>8.61&times; overall speedup</strong> over the CPU baseline, reducing total elapsed time from <strong>679.16 s to 78.84 s</strong>.
 </p>
 <figure class="news-benchmark-figure">
